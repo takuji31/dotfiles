@@ -39,11 +39,13 @@ bun = "latest"
 pnpm = "latest"
 "aqua:walles/moor" = "latest"
 python = "3.15"
+uv = "latest"
 ffmpeg = "latest"
 sheldon = "latest"
 glow = "latest"
 "npm:@astryxdesign/cli" = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
+cf = "latest"
 
 [settings]
 auto_install = true
