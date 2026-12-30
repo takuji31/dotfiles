@@ -45,7 +45,7 @@ sheldon = "latest"
 glow = "latest"
 "npm:@astryxdesign/cli" = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
-cf = "latest"
+cloudflare-cf = "latest"
 
 [env]
 # Python は mise だけで入れる。uv が自分で入れた Python は mise の外に置かれ、消えると venv が壊れる
