@@ -23,7 +23,7 @@ doggo = "latest"
 "aqua:fujiapple852/trippy" = "latest"
 "github:tldr-pages/tlrc" = "latest"
 "github:sharkdp/hyperfine" = "latest"
-"aqua:denisidoro/navi" = "latest"
+"aqua:denisidoro/navi" = { version = "latest", os = ["linux", "windows"] }
 atuin = "latest"
 lazygit = "latest"
 gh = "latest"
